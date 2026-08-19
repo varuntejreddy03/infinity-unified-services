@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #07111f;
+  --color-navy-900: #10253b;
+  --color-navy-800: #163b59;
+  --color-navy-700: #235975;
+  --color-blue-600: #2d718e;
+  --color-blue-500: #5896ab;
+  --color-gold-700: #9a6b2b;
+  --color-gold-500: #c99846;
+  --color-gold-400: #e0b86f;
+  --color-surface: #f7f5f0;
+  --color-dark: #172839;
+
+  --font-heading: "Plus Jakarta Sans", "Manrope", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  body {
+    font-family: var(--font-body);
+    color: var(--color-dark);
+    background: #fffdf9;
+    margin: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .gold-gradient {
+    background: linear-gradient(135deg, #b77f32 0%, #e0b86f 50%, #9a6b2b 100%);
+  }
+  .navy-gradient {
+    background: linear-gradient(135deg, #10253b 0%, #163b59 100%);
+  }
+}
