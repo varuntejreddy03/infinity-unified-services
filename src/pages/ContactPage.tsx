@@ -90,20 +90,17 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Map placeholder */}
-      <section className="h-72 bg-navy-900/5 border-t border-gray-100 flex items-center justify-center">
-        <div className="text-center">
-          <MapPin size={32} className="text-gold-500 mx-auto mb-3" />
-          <p className="text-navy-900 font-semibold text-sm">102, 1st Floor, 6-3-1243/67, M.S. Maqtha</p>
-          <p className="text-gray-500 text-sm">Beside Lake Police Station, Hyderabad, Telangana – 500082</p>
-          <a
-            href="https://maps.google.com/?q=6-3-1243/67+MS+Maqtha+Hyderabad"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-4 inline-flex items-center gap-2 bg-navy-900 text-white px-5 py-2.5 text-sm font-semibold rounded hover:bg-navy-800 transition-colors"
-          >
-            Open in Google Maps
-          </a>
+      {/* Location map */}
+      <section className="border-t border-gray-100 bg-surface py-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3281.3666952398867!2d78.46446499999999!3d17.422251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTfCsDI1JzIwLjEiTiA3OMKwMjcnNTIuMSJF!5e1!3m2!1sen!2sin!4v1787242726696!5m2!1sen!2sin"
+            title="Infinity Unified Services location map"
+            className="w-full h-[420px] rounded border-0"
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+          />
         </div>
       </section>
     </>

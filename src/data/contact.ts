@@ -1,5 +1,5 @@
 export const contact = {
-  phones: ['+91 91339 85759', '+91 99084 29782', '+91 95811 22065'],
+  phones: ['+91 99084 29782', '+91 91339 85759', '+91 95811 22065'],
   email: 'Info@infinityworksservices.com',
   address: {
     line1: '102, 1st Floor',
@@ -13,7 +13,7 @@ export const contact = {
     { days: 'Saturday', time: '9:00 AM – 10:00 PM' },
     { days: 'Sunday', time: '9:00 AM – 10:00 PM' },
   ],
-  whatsapp: '+919133985759',
+  whatsapp: '+919908429782',
   social: {
     facebook: 'https://www.facebook.com/share/1EYsjgGbVC/',
     instagram: 'https://www.instagram.com/infinity.unified.services?utm_source=qr&igsh=cGU1NHk3dmZ1ZzZv',

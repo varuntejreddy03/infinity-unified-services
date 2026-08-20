@@ -136,7 +136,7 @@ export const services: Service[] = [
     description: 'Trained security professionals deployed across corporate, residential, and industrial environments with strict adherence to protocols.',
     longDesc: 'Security is not just about presence — it is about professionalism, vigilance, and reliability. Infinity Unified Services provides trained, verified security personnel for corporate offices, residential communities, factories, events, and commercial establishments. Our guards are trained in access control, visitor management, emergency response, and professional conduct.',
     items: ['Security Guards', 'Corporate Security', 'Apartment Security', 'Factory Security', 'Event Security', 'Office Security', 'Visitor Management', 'Access Control Support'],
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80',
+    image: '/images/security-guard.png',
     benefits: [
       { title: 'Verified Personnel', desc: 'All security staff undergo background verification.' },
       { title: 'Trained Professionals', desc: 'Guards trained in protocols, emergency response, and conduct.' },
