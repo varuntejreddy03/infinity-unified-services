@@ -9,6 +9,7 @@ export interface Service {
   items: string[];
   highlight?: string;
   image: string;
+  gallery?: { src: string; caption: string }[];
   benefits: { title: string; desc: string }[];
   stats: { value: string; label: string }[];
   process: { step: string; title: string; desc: string }[];
@@ -24,8 +25,21 @@ export const services: Service[] = [
     shortDesc: 'Custom interior solutions for residential and commercial spaces.',
     description: 'We create thoughtfully designed interiors that balance aesthetics, functionality, and your unique requirements — from concept to completion.',
     longDesc: 'At Infinity Unified Services, our interior design team works closely with you to understand your vision, lifestyle, and budget. We handle everything from initial space planning and concept development to material selection, execution, and final handover. Whether it is a cozy home renovation or a large-scale commercial fit-out, we deliver spaces that are both beautiful and functional.',
-    items: ['Residential Interiors', 'Commercial Interiors', 'Office Interior Design', 'Modular Kitchens', 'Wardrobes', 'TV Units', 'Living Room Design', 'Bedroom Design', 'Space Planning', 'Interior Renovation'],
-    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80',
+    items: ['Residential Interiors', 'Commercial Interiors', 'Office Interior Design', 'Modular Kitchens', 'Wardrobes', 'TV Units', 'Living Room Design', 'Bedroom Design', 'Curtains & Blinds', 'Headboard Design', 'Space Planning', 'Interior Renovation'],
+    image: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.26 PM.jpeg',
+    gallery: [
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg', caption: 'Elegant Curtain Draping' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.12 PM.jpeg', caption: 'Living Room Curtains' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.14 PM.jpeg', caption: 'Bedroom Curtain Design' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.16 PM.jpeg', caption: 'Sheer & Blackout Curtains' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.17 PM.jpeg', caption: 'Custom Curtain Styling' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.28 PM.jpeg', caption: 'Premium Curtain Finish' },
+      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg', caption: 'Wall Frame Decor' },
+      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.26 PM (1).jpeg', caption: 'Binding & Frame Design' },
+      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.26 PM.jpeg', caption: 'Decorative Wall Frames' },
+      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.27 PM (1).jpeg', caption: 'Custom Wall Art' },
+      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.27 PM.jpeg', caption: 'Interior Wall Styling' },
+    ],
     benefits: [
       { title: 'Personalized Design', desc: 'Every design is tailored to your specific taste, space, and budget.' },
       { title: 'End-to-End Execution', desc: 'From concept to handover — we manage the entire project.' },
@@ -61,8 +75,16 @@ export const services: Service[] = [
     shortDesc: 'Customized furniture designed around style, functionality, and space.',
     description: 'From modular home furniture to corporate workstations, we deliver quality craftsmanship tailored to your space and requirements.',
     longDesc: 'Our furniture solutions combine skilled craftsmanship with thoughtful design. We manufacture and supply custom furniture for homes, offices, and commercial spaces — ensuring every piece fits perfectly in terms of dimensions, aesthetics, and functionality. From modular kitchens to executive conference tables, we handle it all.',
-    items: ['Modular Furniture', 'Office Furniture', 'Home Furniture', 'Wooden Furniture', 'Storage Cabinets', 'Workstations', 'Reception Tables', 'Conference Tables', 'Customized Furniture'],
-    image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1200&q=80',
+    items: ['Modular Furniture', 'Office Furniture', 'Home Furniture', 'Wooden Furniture', 'Storage Cabinets', 'Workstations', 'Reception Tables', 'Conference Tables', 'Curtains & Blinds', 'Headboards', 'Customized Furniture'],
+    image: '/curtains/WhatsApp Image 2026-08-21 at 6.07.14 PM.jpeg',
+    gallery: [
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg', caption: 'Curtain & Blind Solutions' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.12 PM.jpeg', caption: 'Custom Curtain Fitting' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.14 PM.jpeg', caption: 'Bedroom Curtains & Headboard' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.16 PM.jpeg', caption: 'Fabric & Drape Selection' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.17 PM.jpeg', caption: 'Premium Curtain Tracks' },
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.28 PM.jpeg', caption: 'Finished Curtain Installation' },
+    ],
     benefits: [
       { title: 'Custom Dimensions', desc: 'Furniture built to fit your exact space requirements.' },
       { title: 'Durable Materials', desc: 'High-quality wood, laminates, and hardware for long-lasting use.' },
@@ -99,7 +121,22 @@ export const services: Service[] = [
     description: 'Enhance your space with precision-installed false ceilings that combine aesthetics, acoustics, and lighting integration.',
     longDesc: 'False ceilings transform the look and feel of any space while providing practical benefits like improved acoustics, thermal insulation, and concealed wiring. Our team specializes in gypsum, POP, grid, and PVC ceiling systems for homes, offices, and commercial establishments. We ensure clean finishes, proper lighting integration, and durable installations.',
     items: ['Gypsum Ceiling', 'POP Ceiling', 'Grid Ceiling', 'PVC Ceiling', 'Decorative Ceiling Designs', 'Lighting Integration', 'Commercial Ceiling Solutions', 'Residential Ceiling Solutions'],
-    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80',
+    image: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM (1).jpeg',
+    gallery: [
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM (1).jpeg', caption: 'POP Ceiling Design' },
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM.jpeg', caption: 'Gypsum Ceiling Work' },
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM (1).jpeg', caption: 'False Ceiling with Coves' },
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM.jpeg', caption: 'Decorative POP Finish' },
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.23 PM.jpeg', caption: 'Ceiling with Lighting Cutouts' },
+      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM (1).jpeg', caption: 'PVC Ceiling Panel' },
+      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM.jpeg', caption: 'PVC Ceiling Installation' },
+      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM (1).jpeg', caption: 'PVC Ceiling Finish' },
+      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM.jpeg', caption: 'Modern PVC Ceiling' },
+      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.23 PM.jpeg', caption: 'Profile Light Integration' },
+      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM (1).jpeg', caption: 'LED Profile Lighting' },
+      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM.jpeg', caption: 'Cove Lighting Design' },
+      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg', caption: 'Ambient Profile Lights' },
+    ],
     benefits: [
       { title: 'Aesthetic Enhancement', desc: 'Transform plain ceilings into design statements.' },
       { title: 'Lighting Integration', desc: 'Seamless integration of LED and ambient lighting.' },

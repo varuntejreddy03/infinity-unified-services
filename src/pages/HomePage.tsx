@@ -9,6 +9,7 @@ import CTASection from '../components/sections/CTASection';
 import FAQSection from '../components/sections/FAQSection';
 import QuoteForm from '../components/common/QuoteForm';
 import SectionHeading from '../components/ui/SectionHeading';
+import OurWorkSection from '../components/sections/OurWorkSection';
 
 export default function HomePage() {
   return (
@@ -17,6 +18,7 @@ export default function HomePage() {
       <TrustStrip />
       <AboutPreview />
       <ServicesSection />
+      <OurWorkSection />
       <WhyUsSection />
       <IndustriesSection />
       <ProcessSection />

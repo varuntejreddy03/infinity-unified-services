@@ -27,13 +27,16 @@ const includedServiceImages: Record<string, string> = {
   Workstations: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80',
   'Reception Tables': 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80',
   'Conference Tables': 'https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80',
+  'Curtains & Blinds': '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg',
+  'Headboard Design': 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80',
+  Headboards: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80',
   'Customized Furniture': 'https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=900&q=80',
-  'Gypsum Ceiling': 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80',
-  'POP Ceiling': 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80',
+  'Gypsum Ceiling': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM.jpeg',
+  'POP Ceiling': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM.jpeg',
   'Grid Ceiling': 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80',
-  'PVC Ceiling': 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80',
+  'PVC Ceiling': '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM.jpeg',
   'Decorative Ceiling Designs': 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80',
-  'Lighting Integration': 'https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80',
+  'Lighting Integration': '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.23 PM.jpeg',
   'Commercial Ceiling Solutions': 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80',
   'Residential Ceiling Solutions': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=80',
   'Security Guards': '/images/security-guard.png',
@@ -245,6 +248,42 @@ export default function ServiceDetailPage() {
                 ))}
               </div>
             </motion.div>
+
+            {/* Our Work Gallery */}
+            {service.gallery && service.gallery.length > 0 && (
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5 }}
+              >
+                <span className="text-xs font-semibold tracking-widest uppercase text-gold-600 mb-2 block">Our Work</span>
+                <h2 className="font-heading text-2xl font-bold text-navy-900 mb-6">Project Gallery</h2>
+                <div className="columns-2 sm:columns-3 gap-3 space-y-3">
+                  {service.gallery.map((img, i) => (
+                    <motion.div
+                      key={i}
+                      initial={{ opacity: 0, scale: 0.97 }}
+                      whileInView={{ opacity: 1, scale: 1 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.35, delay: i * 0.04 }}
+                      className="group relative overflow-hidden rounded break-inside-avoid"
+                    >
+                      <img
+                        src={img.src}
+                        alt={img.caption}
+                        className="w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                      <p className="absolute bottom-0 inset-x-0 px-3 py-2 text-white text-xs font-semibold translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        {img.caption}
+                      </p>
+                    </motion.div>
+                  ))}
+                </div>
+              </motion.div>
+            )}
 
             {/* Process */}
             <motion.div
