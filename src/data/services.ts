@@ -248,7 +248,15 @@ export const services: Service[] = [
     longDesc: 'Pest infestations can disrupt homes, damage property, and create health hazards. Infinity Unified Services provides professional pest control using safe, approved treatments and modern techniques. Our trained technicians handle everything from general pest control to specialized termite treatments, pre-construction treatments, and commercial pest management programs.',
     items: ['General Pest Control', 'Cockroach Control', 'Ant Control', 'Spider Control', 'Termite Control', 'Pre-Construction Treatment', 'Post-Construction Treatment', 'Rodent Control', 'Mosquito Control', 'Bed Bug Treatment', 'Commercial Pest Management', 'Residential Pest Control', 'Industrial Pest Control', 'Sanitization & Disinfection'],
     highlight: 'Safe treatments • Modern techniques • Trained professionals',
-    image: '/Pest-Control-Hyderabad.jpg',
+    image: '/pest-control/general-real.jpeg',
+    gallery: [
+      { src: '/pest-control/general-real.jpeg', caption: 'General Pest Control' },
+      { src: '/pest-control/commercial-real.jpeg', caption: 'Commercial Pest Control' },
+      { src: '/pest-control/cockroach-real.jpeg', caption: 'Cockroach Control' },
+      { src: '/pest-control/rodent-real.jpeg', caption: 'Rodent Control' },
+      { src: '/pest-control/termite-real.jpeg', caption: 'Termite Control' },
+      { src: '/pest-control/mosquito-real.jpeg', caption: 'Mosquito Control' },
+    ],
     benefits: [
       { title: 'Safe Treatments', desc: 'Approved chemicals safe for families, pets, and the environment.' },
       { title: 'Modern Techniques', desc: 'Latest pest control methods for effective and lasting results.' },

@@ -15,6 +15,12 @@ const photos = [
   { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.16 PM.jpeg', label: 'Sheer Curtains', link: '/services/interior-design' },
   { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg', label: 'Cove Lighting', link: '/services/false-ceiling' },
   { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.27 PM.jpeg', label: 'Interior Wall Styling', link: '/services/interior-design' },
+  { src: '/pest-control/general-real.jpeg', label: 'General Pest Control', link: '/services/pest-control' },
+  { src: '/pest-control/commercial-real.jpeg', label: 'Commercial Pest Control', link: '/services/pest-control' },
+  { src: '/pest-control/cockroach-real.jpeg', label: 'Cockroach Control', link: '/services/pest-control' },
+  { src: '/pest-control/rodent-real.jpeg', label: 'Rodent Control', link: '/services/pest-control' },
+  { src: '/pest-control/termite-real.jpeg', label: 'Termite Control', link: '/services/pest-control' },
+  { src: '/pest-control/mosquito-real.jpeg', label: 'Mosquito Control', link: '/services/pest-control' },
   { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM.jpeg', label: 'Modern PVC Ceiling', link: '/services/false-ceiling' },
 ];
 
