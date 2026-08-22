@@ -22,6 +22,11 @@ const photos = [
   { src: '/pest-control/termite-real.jpeg', label: 'Termite Control', link: '/services/pest-control' },
   { src: '/pest-control/mosquito-real.jpeg', label: 'Mosquito Control', link: '/services/pest-control' },
   { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM.jpeg', label: 'Modern PVC Ceiling', link: '/services/false-ceiling' },
+  { src: '/furniture/beds-headboards.jpeg', label: 'Beds & Headboards', link: '/services/furniture' },
+  { src: '/furniture/custom-furniture.jpeg', label: 'Custom Furniture', link: '/services/furniture' },
+  { src: '/furniture/dining-sets.jpeg', label: 'Dining Sets', link: '/services/furniture' },
+  { src: '/furniture/office-furniture.jpeg', label: 'Office Furniture', link: '/services/furniture' },
+  { src: '/furniture/sofas-lounges.jpeg', label: 'Sofas & Lounges', link: '/services/furniture' },
 ];
 
 export default function OurWorkSection() {
