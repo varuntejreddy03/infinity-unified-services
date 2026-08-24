@@ -2,31 +2,24 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SectionHeading from '../ui/SectionHeading';
+import interiorImage from '../../assets/generated/service-interior.webp';
+import furnitureImage from '../../assets/generated/service-furniture.webp';
+import ceilingImage from '../../assets/generated/service-ceiling.webp';
+import securityImage from '../../assets/generated/service-security.webp';
+import housekeepingImage from '../../assets/generated/service-housekeeping.webp';
+import pestControlImage from '../../assets/generated/service-pest-control.webp';
+import fruitsImage from '../../assets/generated/service-fruits.webp';
+import staffingImage from '../../assets/generated/service-staffing.webp';
 
 const photos = [
-  { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg', label: 'Curtains & Blinds', link: '/services/interior-design' },
-  { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM (1).jpeg', label: 'POP Ceiling', link: '/services/false-ceiling' },
-  { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.12 PM.jpeg', label: 'Living Room Curtains', link: '/services/interior-design' },
-  { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM (1).jpeg', label: 'Profile Light Integration', link: '/services/false-ceiling' },
-  { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.26 PM.jpeg', label: 'Wall Frame Decor', link: '/services/interior-design' },
-  { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM.jpeg', label: 'PVC Ceiling', link: '/services/false-ceiling' },
-  { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.14 PM.jpeg', label: 'Bedroom Curtains', link: '/services/furniture' },
-  { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM (1).jpeg', label: 'Gypsum Ceiling Design', link: '/services/false-ceiling' },
-  { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.16 PM.jpeg', label: 'Sheer Curtains', link: '/services/interior-design' },
-  { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg', label: 'Cove Lighting', link: '/services/false-ceiling' },
-  { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.27 PM.jpeg', label: 'Interior Wall Styling', link: '/services/interior-design' },
-  { src: '/pest-control/general-real.jpeg', label: 'General Pest Control', link: '/services/pest-control' },
-  { src: '/pest-control/commercial-real.jpeg', label: 'Commercial Pest Control', link: '/services/pest-control' },
-  { src: '/pest-control/cockroach-real.jpeg', label: 'Cockroach Control', link: '/services/pest-control' },
-  { src: '/pest-control/rodent-real.jpeg', label: 'Rodent Control', link: '/services/pest-control' },
-  { src: '/pest-control/termite-real.jpeg', label: 'Termite Control', link: '/services/pest-control' },
-  { src: '/pest-control/mosquito-real.jpeg', label: 'Mosquito Control', link: '/services/pest-control' },
-  { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM.jpeg', label: 'Modern PVC Ceiling', link: '/services/false-ceiling' },
-  { src: '/furniture/beds-headboards.jpeg', label: 'Beds & Headboards', link: '/services/furniture' },
-  { src: '/furniture/custom-furniture.jpeg', label: 'Custom Furniture', link: '/services/furniture' },
-  { src: '/furniture/dining-sets.jpeg', label: 'Dining Sets', link: '/services/furniture' },
-  { src: '/furniture/office-furniture.jpeg', label: 'Office Furniture', link: '/services/furniture' },
-  { src: '/furniture/sofas-lounges.jpeg', label: 'Sofas & Lounges', link: '/services/furniture' },
+  { src: interiorImage, label: 'Interior Design', link: '/services/interior-design' },
+  { src: furnitureImage, label: 'Furniture Solutions', link: '/services/furniture' },
+  { src: ceilingImage, label: 'False Ceiling Works', link: '/services/false-ceiling' },
+  { src: securityImage, label: 'Security Services', link: '/services/security' },
+  { src: housekeepingImage, label: 'Housekeeping Services', link: '/services/housekeeping' },
+  { src: pestControlImage, label: 'Pest Control', link: '/services/pest-control' },
+  { src: fruitsImage, label: 'Fresh Fruits Supply', link: '/services/fresh-fruits' },
+  { src: staffingImage, label: 'Staffing Solutions', link: '/services/staffing' },
 ];
 
 export default function OurWorkSection() {
@@ -34,12 +27,12 @@ export default function OurWorkSection() {
     <section className="py-20 bg-surface">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <SectionHeading
-          label="Our Work"
-          title="Real Projects. Real Results."
-          subtitle="A glimpse of our completed work across interiors, curtains, ceilings, and lighting."
+          label="Our Expertise"
+          title="One Standard. Every Service."
+          subtitle="A coordinated team and a consistent commitment to quality across every service we provide."
         />
 
-        <div className="columns-2 sm:columns-3 lg:columns-4 gap-3 space-y-3">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
           {photos.map((photo, i) => (
             <motion.div
               key={i}
@@ -47,13 +40,13 @@ export default function OurWorkSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.04 }}
-              className="group relative overflow-hidden rounded break-inside-avoid cursor-pointer"
+              className="group relative overflow-hidden rounded aspect-[4/3] cursor-pointer"
             >
               <Link to={photo.link}>
                 <img
                   src={photo.src}
                   alt={photo.label}
-                  className="w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-navy-900/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

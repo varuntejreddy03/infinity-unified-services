@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SectionHeading from '../ui/SectionHeading';
-import aboutOffice from '../../assets/images/about-office.jpg';
+import aboutTeam from '../../assets/generated/about-team.webp';
 
 export default function AboutPreview() {
   return (
@@ -17,8 +17,8 @@ export default function AboutPreview() {
         >
           <div className="relative rounded overflow-hidden aspect-[4/3]">
             <img
-              src={aboutOffice}
-              alt="Infinity Unified Services — Professional corporate building"
+              src={aboutTeam}
+              alt="Infinity Unified Services professional team"
               className="w-full h-full object-cover"
               loading="lazy"
             />

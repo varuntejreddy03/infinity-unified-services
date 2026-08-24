@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Phone } from 'lucide-react';
 import { contact } from '../../data/contact';
-import ctaBg from '../../assets/images/cta-bg.jpg';
+import ctaBg from '../../assets/generated/cta-workspace.webp';
 
 export default function CTASection() {
   return (

@@ -5,19 +5,28 @@ import SectionHeading from '../components/ui/SectionHeading';
 import CTASection from '../components/sections/CTASection';
 import { staffingCategories } from '../data/content';
 import { Link } from 'react-router-dom';
+import housekeepingImage from '../assets/generated/service-housekeeping.webp';
+import securityImage from '../assets/generated/service-security.webp';
+import permanentStaffingImage from '../assets/generated/item-staffing-permanent.webp';
+import temporaryStaffingImage from '../assets/generated/item-staffing-temporary.webp';
+import contractStaffingImage from '../assets/generated/item-staffing-contract.webp';
+import corporateSupportImage from '../assets/generated/item-staffing-office-support.webp';
+import warehouseStaffingImage from '../assets/generated/item-staffing-warehouse.webp';
+import skilledStaffingImage from '../assets/generated/item-staffing-skilled.webp';
+import semiSkilledStaffingImage from '../assets/generated/item-staffing-semi-skilled.webp';
 
 const iconMap: Record<string, React.ElementType> = { UserCheck, UserClock: Clock, FileText, Building2, Sparkles, Shield, Warehouse, Wrench, HardHat };
 
 const staffingImages: Record<string, string> = {
-  'Permanent Staffing': 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80',
-  'Temporary Staffing': 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80',
-  'Contract Staffing': 'https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=900&q=80',
-  'Corporate Support': 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80',
-  'Housekeeping Workforce': 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80',
-  'Security Workforce': '/images/security-guard.png',
-  'Warehouse Workforce': 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
-  'Skilled Workforce': 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80',
-  'Semi-Skilled Workforce': 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80',
+  'Permanent Staffing': permanentStaffingImage,
+  'Temporary Staffing': temporaryStaffingImage,
+  'Contract Staffing': contractStaffingImage,
+  'Corporate Support': corporateSupportImage,
+  'Housekeeping Workforce': housekeepingImage,
+  'Security Workforce': securityImage,
+  'Warehouse Workforce': warehouseStaffingImage,
+  'Skilled Workforce': skilledStaffingImage,
+  'Semi-Skilled Workforce': semiSkilledStaffingImage,
 };
 
 export default function StaffingPage() {

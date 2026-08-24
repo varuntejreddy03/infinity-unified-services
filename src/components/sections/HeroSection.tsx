@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Phone } from 'lucide-react';
 import { contact } from '../../data/contact';
-import heroBg from '../../assets/images/hero-bg.jpg';
+import heroBg from '../../assets/generated/hero-team.webp';
 
 export default function HeroSection() {
   return (
@@ -11,8 +11,8 @@ export default function HeroSection() {
       <div className="absolute inset-0">
         <img
           src={heroBg}
-          alt="Professional corporate interior"
-          className="w-full h-full object-cover opacity-20"
+          alt="Infinity Unified Services team in a modern commercial interior"
+          className="w-full h-full object-cover opacity-30"
           loading="eager"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/90 to-navy-900/60" />

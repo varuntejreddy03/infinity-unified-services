@@ -4,22 +4,34 @@ import PageHero from '../components/ui/PageHero';
 import SectionHeading from '../components/ui/SectionHeading';
 import CTASection from '../components/sections/CTASection';
 import { industries } from '../data/content';
+import apartmentImage from '../assets/generated/item-security-apartment.webp';
+import officeImage from '../assets/generated/item-office-interior.webp';
+import itCompanyImage from '../assets/generated/item-staffing-customer-support.webp';
+import hospitalImage from '../assets/generated/item-fruits-hospital.webp';
+import educationImage from '../assets/generated/item-fruits-education.webp';
+import hotelImage from '../assets/generated/item-fruits-hotel.webp';
+import restaurantImage from '../assets/generated/item-fruits-restaurant.webp';
+import warehouseImage from '../assets/generated/item-staffing-warehouse.webp';
+import retailImage from '../assets/generated/industry-retail.webp';
+import securityImage from '../assets/generated/service-security.webp';
+import manufacturingImage from '../assets/generated/item-staffing-semi-skilled.webp';
+import eventImage from '../assets/generated/item-security-event.webp';
 
 const iconMap: Record<string, React.ElementType> = { Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, CalendarDays };
 
 const industryImages: Record<string, string> = {
-  'Residential Communities': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=80',
-  'Corporate Offices': 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80',
-  'IT Companies': 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80',
-  Hospitals: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=900&q=80',
-  'Educational Institutions': 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80',
-  Hotels: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80',
-  Restaurants: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80',
-  Warehouses: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
-  'Retail Stores': 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80',
-  'Commercial Buildings': 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80',
-  'Manufacturing Units': 'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80',
-  'Event Management': 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80',
+  'Residential Communities': apartmentImage,
+  'Corporate Offices': officeImage,
+  'IT Companies': itCompanyImage,
+  Hospitals: hospitalImage,
+  'Educational Institutions': educationImage,
+  Hotels: hotelImage,
+  Restaurants: restaurantImage,
+  Warehouses: warehouseImage,
+  'Retail Stores': retailImage,
+  'Commercial Buildings': securityImage,
+  'Manufacturing Units': manufacturingImage,
+  'Event Management': eventImage,
 };
 
 export default function IndustriesPage() {

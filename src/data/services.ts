@@ -1,3 +1,12 @@
+import interiorImage from '../assets/generated/service-interior.webp';
+import furnitureImage from '../assets/generated/service-furniture.webp';
+import ceilingImage from '../assets/generated/service-ceiling.webp';
+import securityImage from '../assets/generated/service-security.webp';
+import housekeepingImage from '../assets/generated/service-housekeeping.webp';
+import pestControlImage from '../assets/generated/service-pest-control.webp';
+import fruitsImage from '../assets/generated/service-fruits.webp';
+import staffingImage from '../assets/generated/service-staffing.webp';
+
 export interface Service {
   id: string;
   title: string;
@@ -26,20 +35,7 @@ export const services: Service[] = [
     description: 'We create thoughtfully designed interiors that balance aesthetics, functionality, and your unique requirements — from concept to completion.',
     longDesc: 'At Infinity Unified Services, our interior design team works closely with you to understand your vision, lifestyle, and budget. We handle everything from initial space planning and concept development to material selection, execution, and final handover. Whether it is a cozy home renovation or a large-scale commercial fit-out, we deliver spaces that are both beautiful and functional.',
     items: ['Residential Interiors', 'Commercial Interiors', 'Office Interior Design', 'Modular Kitchens', 'Wardrobes', 'TV Units', 'Living Room Design', 'Bedroom Design', 'Curtains & Blinds', 'Headboard Design', 'Space Planning', 'Interior Renovation'],
-    image: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.26 PM.jpeg',
-    gallery: [
-      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg', caption: 'Elegant Curtain Draping' },
-      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.12 PM.jpeg', caption: 'Living Room Curtains' },
-      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.14 PM.jpeg', caption: 'Bedroom Curtain Design' },
-      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.16 PM.jpeg', caption: 'Sheer & Blackout Curtains' },
-      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.17 PM.jpeg', caption: 'Custom Curtain Styling' },
-      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.28 PM.jpeg', caption: 'Premium Curtain Finish' },
-      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg', caption: 'Wall Frame Decor' },
-      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.26 PM (1).jpeg', caption: 'Binding & Frame Design' },
-      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.26 PM.jpeg', caption: 'Decorative Wall Frames' },
-      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.27 PM (1).jpeg', caption: 'Custom Wall Art' },
-      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.27 PM.jpeg', caption: 'Interior Wall Styling' },
-    ],
+    image: interiorImage,
     benefits: [
       { title: 'Personalized Design', desc: 'Every design is tailored to your specific taste, space, and budget.' },
       { title: 'End-to-End Execution', desc: 'From concept to handover — we manage the entire project.' },
@@ -76,14 +72,7 @@ export const services: Service[] = [
     description: 'From modular home furniture to corporate workstations, we deliver quality craftsmanship tailored to your space and requirements.',
     longDesc: 'Our furniture solutions combine skilled craftsmanship with thoughtful design. We manufacture and supply custom furniture for homes, offices, and commercial spaces — ensuring every piece fits perfectly in terms of dimensions, aesthetics, and functionality. From modular kitchens to executive conference tables, we handle it all.',
     items: ['Modular Furniture', 'Office Furniture', 'Home Furniture', 'Wooden Furniture', 'Storage Cabinets', 'Workstations', 'Reception Tables', 'Conference Tables', 'Curtains & Blinds', 'Headboards', 'Customized Furniture'],
-    image: '/furniture/custom-furniture.jpeg',
-    gallery: [
-      { src: '/furniture/beds-headboards.jpeg', caption: 'Beds & Headboards' },
-      { src: '/furniture/custom-furniture.jpeg', caption: 'Custom Furniture' },
-      { src: '/furniture/dining-sets.jpeg', caption: 'Dining Sets' },
-      { src: '/furniture/office-furniture.jpeg', caption: 'Office Furniture' },
-      { src: '/furniture/sofas-lounges.jpeg', caption: 'Sofas & Lounges' },
-    ],
+    image: furnitureImage,
     benefits: [
       { title: 'Custom Dimensions', desc: 'Furniture built to fit your exact space requirements.' },
       { title: 'Durable Materials', desc: 'High-quality wood, laminates, and hardware for long-lasting use.' },
@@ -120,22 +109,7 @@ export const services: Service[] = [
     description: 'Enhance your space with precision-installed false ceilings that combine aesthetics, acoustics, and lighting integration.',
     longDesc: 'False ceilings transform the look and feel of any space while providing practical benefits like improved acoustics, thermal insulation, and concealed wiring. Our team specializes in gypsum, POP, grid, and PVC ceiling systems for homes, offices, and commercial establishments. We ensure clean finishes, proper lighting integration, and durable installations.',
     items: ['Gypsum Ceiling', 'POP Ceiling', 'Grid Ceiling', 'PVC Ceiling', 'Decorative Ceiling Designs', 'Lighting Integration', 'Commercial Ceiling Solutions', 'Residential Ceiling Solutions'],
-    image: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM (1).jpeg',
-    gallery: [
-      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM (1).jpeg', caption: 'POP Ceiling Design' },
-      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM.jpeg', caption: 'Gypsum Ceiling Work' },
-      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM (1).jpeg', caption: 'False Ceiling with Coves' },
-      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM.jpeg', caption: 'Decorative POP Finish' },
-      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.23 PM.jpeg', caption: 'Ceiling with Lighting Cutouts' },
-      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM (1).jpeg', caption: 'PVC Ceiling Panel' },
-      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM.jpeg', caption: 'PVC Ceiling Installation' },
-      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM (1).jpeg', caption: 'PVC Ceiling Finish' },
-      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM.jpeg', caption: 'Modern PVC Ceiling' },
-      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.23 PM.jpeg', caption: 'Profile Light Integration' },
-      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM (1).jpeg', caption: 'LED Profile Lighting' },
-      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM.jpeg', caption: 'Cove Lighting Design' },
-      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg', caption: 'Ambient Profile Lights' },
-    ],
+    image: ceilingImage,
     benefits: [
       { title: 'Aesthetic Enhancement', desc: 'Transform plain ceilings into design statements.' },
       { title: 'Lighting Integration', desc: 'Seamless integration of LED and ambient lighting.' },
@@ -172,7 +146,7 @@ export const services: Service[] = [
     description: 'Trained security professionals deployed across corporate, residential, and industrial environments with strict adherence to protocols.',
     longDesc: 'Security is not just about presence — it is about professionalism, vigilance, and reliability. Infinity Unified Services provides trained, verified security personnel for corporate offices, residential communities, factories, events, and commercial establishments. Our guards are trained in access control, visitor management, emergency response, and professional conduct.',
     items: ['Security Guards', 'Corporate Security', 'Apartment Security', 'Factory Security', 'Event Security', 'Office Security', 'Visitor Management', 'Access Control Support'],
-    image: '/images/security-guard.png',
+    image: securityImage,
     benefits: [
       { title: 'Verified Personnel', desc: 'All security staff undergo background verification.' },
       { title: 'Trained Professionals', desc: 'Guards trained in protocols, emergency response, and conduct.' },
@@ -209,7 +183,7 @@ export const services: Service[] = [
     description: 'Dependable housekeeping staff and cleaning professionals for offices, residences, and commercial facilities.',
     longDesc: 'A clean, well-maintained environment reflects professionalism and care. Our housekeeping and maid services provide trained, reliable staff for offices, homes, hospitals, hotels, and commercial spaces. From daily cleaning routines to deep cleaning assignments, our team ensures your space remains spotless and hygienic at all times.',
     items: ['Housekeeping Staff', 'Office Cleaning', 'Residential Maid Services', 'Deep Cleaning Support', 'Pantry Staff', 'Office Boy Services', 'Cleaning Staff', 'Facility Support Staff'],
-    image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&q=80',
+    image: housekeepingImage,
     benefits: [
       { title: 'Trained Staff', desc: 'Housekeeping professionals trained in cleaning standards and hygiene.' },
       { title: 'Reliable Attendance', desc: 'Consistent staffing with backup arrangements.' },
@@ -247,15 +221,7 @@ export const services: Service[] = [
     longDesc: 'Pest infestations can disrupt homes, damage property, and create health hazards. Infinity Unified Services provides professional pest control using safe, approved treatments and modern techniques. Our trained technicians handle everything from general pest control to specialized termite treatments, pre-construction treatments, and commercial pest management programs.',
     items: ['General Pest Control', 'Cockroach Control', 'Ant Control', 'Spider Control', 'Termite Control', 'Pre-Construction Treatment', 'Post-Construction Treatment', 'Rodent Control', 'Mosquito Control', 'Bed Bug Treatment', 'Commercial Pest Management', 'Residential Pest Control', 'Industrial Pest Control', 'Sanitization & Disinfection'],
     highlight: 'Safe treatments • Modern techniques • Trained professionals',
-    image: '/pest-control/general-real.jpeg',
-    gallery: [
-      { src: '/pest-control/general-real.jpeg', caption: 'General Pest Control' },
-      { src: '/pest-control/commercial-real.jpeg', caption: 'Commercial Pest Control' },
-      { src: '/pest-control/cockroach-real.jpeg', caption: 'Cockroach Control' },
-      { src: '/pest-control/rodent-real.jpeg', caption: 'Rodent Control' },
-      { src: '/pest-control/termite-real.jpeg', caption: 'Termite Control' },
-      { src: '/pest-control/mosquito-real.jpeg', caption: 'Mosquito Control' },
-    ],
+    image: pestControlImage,
     benefits: [
       { title: 'Safe Treatments', desc: 'Approved chemicals safe for families, pets, and the environment.' },
       { title: 'Modern Techniques', desc: 'Latest pest control methods for effective and lasting results.' },
@@ -293,7 +259,7 @@ export const services: Service[] = [
     longDesc: 'Fresh fruits are an essential part of healthy workplace and hospitality environments. Infinity Unified Services provides reliable, hygienic, and timely fresh fruit supply to corporate offices, hotels, hospitals, restaurants, cafeterias, and events across Hyderabad. We ensure consistent quality, proper handling, and on-time delivery every time.',
     items: ['Corporate Offices', 'Hotels', 'Restaurants', 'Cafeterias', 'Hospitals', 'Educational Institutions', 'Events & Functions'],
     highlight: 'Freshness • Quality • Hygiene • Timely Delivery',
-    image: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=1200&q=80',
+    image: fruitsImage,
     benefits: [
       { title: 'Farm-Fresh Quality', desc: 'Carefully sourced fresh fruits delivered at peak freshness.' },
       { title: 'Hygienic Handling', desc: 'Strict hygiene standards throughout sourcing and delivery.' },
@@ -330,7 +296,7 @@ export const services: Service[] = [
     description: 'We connect businesses with skilled, semi-skilled, and support staff across multiple domains — from corporate offices to warehouses.',
     longDesc: 'Finding the right people for the right roles is critical to business success. Infinity Unified Services provides comprehensive staffing solutions — from permanent placements to temporary and contract staffing across multiple industries. We handle candidate sourcing, screening, and deployment so you can focus on your core business.',
     items: ['Permanent Staffing', 'Temporary Staffing', 'Contract Staffing', 'Office Support Staff', 'Housekeeping Staff', 'Security Personnel', 'Front Office Executives', 'Customer Support Executives', 'Data Entry Operators', 'Warehouse Staff', 'Skilled Workforce', 'Semi-skilled Workforce'],
-    image: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&q=80',
+    image: staffingImage,
     benefits: [
       { title: 'Verified Candidates', desc: 'All candidates undergo background and reference checks.' },
       { title: 'Quick Deployment', desc: 'Fast turnaround to meet urgent staffing requirements.' },

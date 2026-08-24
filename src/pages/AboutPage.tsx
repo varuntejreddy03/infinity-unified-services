@@ -5,7 +5,7 @@ import PageHero from '../components/ui/PageHero';
 import SectionHeading from '../components/ui/SectionHeading';
 import CTASection from '../components/sections/CTASection';
 import { values } from '../data/content';
-import teamImage from '../assets/images/team.jpg';
+import teamImage from '../assets/generated/about-team.webp';
 
 const iconMap: Record<string, React.ElementType> = { Star, Heart, Eye, Award, Clock, Shield, TrendingUp };
 

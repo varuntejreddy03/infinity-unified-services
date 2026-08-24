@@ -5,88 +5,137 @@ import { services } from '../data/services';
 import CTASection from '../components/sections/CTASection';
 import NotFoundPage from './NotFoundPage';
 import { contact } from '../data/contact';
+import officeInteriorImage from '../assets/generated/item-office-interior.webp';
+import modularKitchenImage from '../assets/generated/item-modular-kitchen.webp';
+import wardrobeImage from '../assets/generated/item-wardrobe.webp';
+import bedroomHeadboardImage from '../assets/generated/item-bedroom-headboard.webp';
+import interiorRenovationImage from '../assets/generated/item-interior-renovation.webp';
+import interiorImage from '../assets/generated/service-interior.webp';
+import furnitureImage from '../assets/generated/service-furniture.webp';
+import securityImage from '../assets/generated/service-security.webp';
+import housekeepingImage from '../assets/generated/service-housekeeping.webp';
+import aboutTeamImage from '../assets/generated/about-team.webp';
+import ceilingGridImage from '../assets/generated/item-ceiling-grid.webp';
+import securityApartmentImage from '../assets/generated/item-security-apartment.webp';
+import securityFactoryImage from '../assets/generated/item-security-factory.webp';
+import securityEventImage from '../assets/generated/item-security-event.webp';
+import housekeepingResidentialImage from '../assets/generated/item-housekeeping-residential.webp';
+import housekeepingDeepImage from '../assets/generated/item-housekeeping-deep.webp';
+import housekeepingPantryImage from '../assets/generated/item-housekeeping-pantry.webp';
+import housekeepingOfficeSupportImage from '../assets/generated/item-housekeeping-office-support.webp';
+import fruitsCorporateImage from '../assets/generated/item-fruits-corporate.webp';
+import fruitsHotelImage from '../assets/generated/item-fruits-hotel.webp';
+import fruitsRestaurantImage from '../assets/generated/item-fruits-restaurant.webp';
+import fruitsCafeteriaImage from '../assets/generated/item-fruits-cafeteria.webp';
+import fruitsHospitalImage from '../assets/generated/item-fruits-hospital.webp';
+import fruitsEducationImage from '../assets/generated/item-fruits-education.webp';
+import fruitsEventsImage from '../assets/generated/item-fruits-events.webp';
+import staffingPermanentImage from '../assets/generated/item-staffing-permanent.webp';
+import staffingTemporaryImage from '../assets/generated/item-staffing-temporary.webp';
+import staffingContractImage from '../assets/generated/item-staffing-contract.webp';
+import staffingOfficeSupportImage from '../assets/generated/item-staffing-office-support.webp';
+import staffingFrontOfficeImage from '../assets/generated/item-staffing-front-office.webp';
+import staffingCustomerSupportImage from '../assets/generated/item-staffing-customer-support.webp';
+import staffingDataEntryImage from '../assets/generated/item-staffing-data-entry.webp';
+import staffingWarehouseImage from '../assets/generated/item-staffing-warehouse.webp';
+import staffingSkilledImage from '../assets/generated/item-staffing-skilled.webp';
+import staffingSemiSkilledImage from '../assets/generated/item-staffing-semi-skilled.webp';
+import pestGeneralImage from '../assets/generated/item-pest-general.webp';
+import pestCockroachImage from '../assets/generated/item-pest-cockroach.webp';
+import pestAntImage from '../assets/generated/item-pest-ant.webp';
+import pestSpiderImage from '../assets/generated/item-pest-spider.webp';
+import pestTermiteImage from '../assets/generated/item-pest-termite.webp';
+import pestPreConstructionImage from '../assets/generated/item-pest-pre-construction.webp';
+import pestPostConstructionImage from '../assets/generated/item-pest-post-construction.webp';
+import pestRodentImage from '../assets/generated/item-pest-rodent.webp';
+import pestMosquitoImage from '../assets/generated/item-pest-mosquito.webp';
+import pestBedbugImage from '../assets/generated/item-pest-bedbug.webp';
+import pestCommercialImage from '../assets/generated/item-pest-commercial.webp';
+import pestResidentialImage from '../assets/generated/item-pest-residential.webp';
+import pestIndustrialImage from '../assets/generated/item-pest-industrial.webp';
+import pestSanitizationImage from '../assets/generated/item-pest-sanitization.webp';
 
 const iconMap: Record<string, React.ElementType> = { Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users };
 
 const includedServiceImages: Record<string, string> = {
-  'Residential Interiors': 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80',
-  'Commercial Interiors': 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80',
-  'Office Interior Design': 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80',
-  'Modular Kitchens': 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80',
-  Wardrobes: 'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=900&q=80',
-  'TV Units': 'https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=80',
-  'Living Room Design': 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=80',
-  'Bedroom Design': 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80',
-  'Space Planning': 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80',
-  'Interior Renovation': 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80',
-  'Modular Furniture': '/furniture/custom-furniture.jpeg',
+  'Residential Interiors': interiorImage,
+  'Commercial Interiors': officeInteriorImage,
+  'Office Interior Design': officeInteriorImage,
+  'Modular Kitchens': modularKitchenImage,
+  Wardrobes: wardrobeImage,
+  'TV Units': interiorImage,
+  'Living Room Design': interiorImage,
+  'Bedroom Design': bedroomHeadboardImage,
+  'Curtains & Blinds': '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg',
+  'Headboard Design': bedroomHeadboardImage,
+  'Space Planning': aboutTeamImage,
+  'Interior Renovation': interiorRenovationImage,
+  'Modular Furniture': furnitureImage,
   'Office Furniture': '/furniture/office-furniture.jpeg',
   'Home Furniture': '/furniture/sofas-lounges.jpeg',
-  'Wooden Furniture': '/furniture/beds-headboards.jpeg',
-  'Storage Cabinets': '/furniture/custom-furniture.jpeg',
+  'Wooden Furniture': furnitureImage,
+  'Storage Cabinets': wardrobeImage,
   Workstations: '/furniture/office-furniture.jpeg',
   'Reception Tables': '/furniture/dining-sets.jpeg',
   'Conference Tables': '/furniture/dining-sets.jpeg',
-  'Curtains & Blinds': '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg',
-  'Headboard Design': '/furniture/beds-headboards.jpeg',
-  Headboards: '/furniture/beds-headboards.jpeg',
-  'Customized Furniture': '/furniture/custom-furniture.jpeg',
+  Headboards: bedroomHeadboardImage,
+  'Customized Furniture': furnitureImage,
   'Gypsum Ceiling': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM.jpeg',
   'POP Ceiling': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM.jpeg',
-  'Grid Ceiling': 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80',
-  'PVC Ceiling': '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM.jpeg',
-  'Decorative Ceiling Designs': 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80',
+  'Grid Ceiling': ceilingGridImage,
+  'PVC Ceiling': '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM.jpeg',
+  'Decorative Ceiling Designs': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM (1).jpeg',
   'Lighting Integration': '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.23 PM.jpeg',
-  'Commercial Ceiling Solutions': 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80',
-  'Residential Ceiling Solutions': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=80',
-  'Security Guards': '/images/security-guard.png',
-  'Corporate Security': 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80',
-  'Apartment Security': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=80',
-  'Factory Security': 'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80',
-  'Event Security': 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80',
-  'Office Security': 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80',
-  'Visitor Management': 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=80',
-  'Access Control Support': 'https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=900&q=80',
-  'Housekeeping Staff': 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80',
-  'Office Cleaning': 'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=900&q=80',
-  'Residential Maid Services': 'https://images.unsplash.com/photo-1585832770485-e68a5dbfad52?auto=format&fit=crop&w=900&q=80',
-  'Deep Cleaning Support': 'https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=900&q=80',
-  'Pantry Staff': 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80',
-  'Office Boy Services': 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80',
-  'Cleaning Staff': 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=900&q=80',
-  'Facility Support Staff': 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80',
-  'General Pest Control': '/pest-control/general-real.jpeg',
-  'Cockroach Control': '/pest-control/cockroach-real.jpeg',
-  'Ant Control': '/pest-control/ant.jpg',
-  'Spider Control': '/pest-control/spider.jpg',
-  'Termite Control': '/pest-control/termite-real.jpeg',
-  'Pre-Construction Treatment': '/pest-control/pre-construction.jpg',
-  'Post-Construction Treatment': '/pest-control/post-construction.jpg',
-  'Rodent Control': '/pest-control/rodent-real.jpeg',
-  'Mosquito Control': '/pest-control/mosquito-real.jpeg',
-  'Bed Bug Treatment': '/pest-control/bedbug.jpg',
-  'Commercial Pest Management': '/pest-control/commercial-real.jpeg',
-  'Residential Pest Control': '/pest-control/general-real.jpeg',
-  'Industrial Pest Control': '/pest-control/industrial.jpg',
-  'Sanitization & Disinfection': '/pest-control/sanitization.jpg',
-  'Corporate Offices': 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80',
-  Hotels: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80',
-  Restaurants: 'https://images.unsplash.com/photo-1515003193007-e7603b7d7c55?auto=format&fit=crop&w=900&q=80',
-  Cafeterias: 'https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80',
-  Hospitals: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=900&q=80',
-  'Educational Institutions': 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80',
-  'Events & Functions': 'https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=80',
-  'Permanent Staffing': 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80',
-  'Temporary Staffing': 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80',
-  'Contract Staffing': 'https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=900&q=80',
-  'Office Support Staff': 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80',
-  'Security Personnel': 'https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=900&q=80',
-  'Front Office Executives': 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80',
-  'Customer Support Executives': 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80',
-  'Data Entry Operators': 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80',
-  'Warehouse Staff': 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
-  'Skilled Workforce': 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80',
-  'Semi-skilled Workforce': 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80',
+  'Commercial Ceiling Solutions': '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM.jpeg',
+  'Residential Ceiling Solutions': '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg',
+  'Security Guards': securityImage,
+  'Corporate Security': securityImage,
+  'Apartment Security': securityApartmentImage,
+  'Factory Security': securityFactoryImage,
+  'Event Security': securityEventImage,
+  'Office Security': securityImage,
+  'Visitor Management': securityImage,
+  'Access Control Support': securityImage,
+  'Housekeeping Staff': housekeepingImage,
+  'Office Cleaning': housekeepingImage,
+  'Residential Maid Services': housekeepingResidentialImage,
+  'Deep Cleaning Support': housekeepingDeepImage,
+  'Pantry Staff': housekeepingPantryImage,
+  'Office Boy Services': housekeepingOfficeSupportImage,
+  'Cleaning Staff': housekeepingImage,
+  'Facility Support Staff': housekeepingImage,
+  'General Pest Control': pestGeneralImage,
+  'Cockroach Control': pestCockroachImage,
+  'Ant Control': pestAntImage,
+  'Spider Control': pestSpiderImage,
+  'Termite Control': pestTermiteImage,
+  'Pre-Construction Treatment': pestPreConstructionImage,
+  'Post-Construction Treatment': pestPostConstructionImage,
+  'Rodent Control': pestRodentImage,
+  'Mosquito Control': pestMosquitoImage,
+  'Bed Bug Treatment': pestBedbugImage,
+  'Commercial Pest Management': pestCommercialImage,
+  'Residential Pest Control': pestResidentialImage,
+  'Industrial Pest Control': pestIndustrialImage,
+  'Sanitization & Disinfection': pestSanitizationImage,
+  'Corporate Offices': fruitsCorporateImage,
+  Hotels: fruitsHotelImage,
+  Restaurants: fruitsRestaurantImage,
+  Cafeterias: fruitsCafeteriaImage,
+  Hospitals: fruitsHospitalImage,
+  'Educational Institutions': fruitsEducationImage,
+  'Events & Functions': fruitsEventsImage,
+  'Permanent Staffing': staffingPermanentImage,
+  'Temporary Staffing': staffingTemporaryImage,
+  'Contract Staffing': staffingContractImage,
+  'Office Support Staff': staffingOfficeSupportImage,
+  'Security Personnel': securityImage,
+  'Front Office Executives': staffingFrontOfficeImage,
+  'Customer Support Executives': staffingCustomerSupportImage,
+  'Data Entry Operators': staffingDataEntryImage,
+  'Warehouse Staff': staffingWarehouseImage,
+  'Skilled Workforce': staffingSkilledImage,
+  'Semi-skilled Workforce': staffingSemiSkilledImage,
 };
 
 export default function ServiceDetailPage() {
@@ -232,18 +281,16 @@ export default function ServiceDetailPage() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.35, delay: i * 0.04 }}
-                    className="group relative h-40 overflow-hidden rounded bg-navy-900"
+                    className="group relative h-44 overflow-hidden rounded bg-navy-900"
                   >
                     <img
                       src={includedServiceImages[item] ?? service.image}
                       alt={item}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-900/20 to-transparent" />
-                    <div className="absolute inset-x-0 bottom-0 p-4">
-                      <h3 className="font-heading text-sm font-bold text-white">{item}</h3>
-                    </div>
+                    <div className="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-900/15 to-transparent" />
+                    <h3 className="absolute inset-x-0 bottom-0 p-4 font-heading text-sm font-bold text-white">{item}</h3>
                   </motion.div>
                 ))}
               </div>
