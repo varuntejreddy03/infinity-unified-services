@@ -9,9 +9,8 @@ export const contact = {
     country: 'India',
   },
   hours: [
-    { days: 'Monday – Friday', time: '9:00 AM – 10:00 PM' },
-    { days: 'Saturday', time: '9:00 AM – 10:00 PM' },
-    { days: 'Sunday', time: '9:00 AM – 10:00 PM' },
+    { days: 'Monday – Friday', time: '10:00 AM – 7:00 PM' },
+    { days: 'Saturday & Sunday', time: 'Closed' },
   ],
   whatsapp: '+919908429782',
   social: {

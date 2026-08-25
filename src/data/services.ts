@@ -1,8 +1,8 @@
-import interiorImage from '../assets/generated/service-interior.webp';
+import interiorImage from '../assets/generated/item-living-room.webp';
 import furnitureImage from '../assets/generated/service-furniture.webp';
 import ceilingImage from '../assets/generated/service-ceiling.webp';
 import securityImage from '../assets/generated/service-security.webp';
-import housekeepingImage from '../assets/generated/service-housekeeping.webp';
+import housekeepingImage from '../assets/generated/item-housekeeping-residential.webp';
 import pestControlImage from '../assets/generated/service-pest-control.webp';
 import fruitsImage from '../assets/generated/service-fruits.webp';
 import staffingImage from '../assets/generated/service-staffing.webp';
@@ -45,7 +45,7 @@ export const services: Service[] = [
     stats: [
       { value: '8+', label: 'Service Categories' },
       { value: '100%', label: 'Client-Focused' },
-      { value: '9AM–10PM', label: 'Available Daily' },
+      { value: '10AM–7PM', label: 'Mon – Fri' },
     ],
     process: [
       { step: '01', title: 'Consultation', desc: 'We understand your requirements, preferences, and budget.' },
@@ -61,6 +61,14 @@ export const services: Service[] = [
       'Premium material sourcing',
       'Timely project completion',
       'Post-handover support',
+    ],
+    gallery: [
+      { src: '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg', caption: 'Luxury Living Room Curtains & Drapes' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.38 AM.jpeg', caption: 'Master Bedroom Full-Height Chevron Accent Wall' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM (1).jpeg', caption: 'Diamond-Tufted Luxury Bedroom Headboard' },
+      { src: '/Binding design and wall frame decor/WhatsApp Image 2026-08-21 at 6.06.27 PM (1).jpeg', caption: 'Decorative Wall Frame & Moulding Design' },
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM (1).jpeg', caption: 'Living Area Gypsum Ceiling with Chandelier' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.33 AM.jpeg', caption: 'Custom Velvet Living Room Seating Design' },
     ],
   },
   {
@@ -82,7 +90,7 @@ export const services: Service[] = [
     stats: [
       { value: '8+', label: 'Service Categories' },
       { value: '100%', label: 'Custom-Built' },
-      { value: '9AM–10PM', label: 'Available Daily' },
+      { value: '10AM–7PM', label: 'Mon – Fri' },
     ],
     process: [
       { step: '01', title: 'Site Measurement', desc: 'Accurate measurements of your space are taken.' },
@@ -98,6 +106,24 @@ export const services: Service[] = [
       'Residential and commercial projects',
       'Competitive and transparent pricing',
       'Installation included',
+    ],
+    gallery: [
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.35 AM (1).jpeg', caption: 'Modern Modular Office & Lounge Seating' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.33 AM.jpeg', caption: 'Teal Velvet Luxury Sectional Sofa' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.35 AM.jpeg', caption: 'Recliner Sofa Set (3-Seater + Dual Recliners)' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM.jpeg', caption: 'Custom Curved Banquet Cushion Seating' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.35 AM (2).jpeg', caption: 'Classic Wooden Living Room Sofa Set' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.34 AM.jpeg', caption: 'Handcrafted Wooden Accent Sofa' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.34 AM (1).jpeg', caption: 'Peacock Blue Sectional Couch' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.34 AM (2).jpeg', caption: 'Contemporary Sectional Living Set' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.33 AM (3).jpeg', caption: 'Dusty Rose Modern Corner Sofa' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM (1).jpeg', caption: 'Luxury Diamond-Tufted Headboard' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.37 AM (1).jpeg', caption: 'Geometric Panelled Bed Headboard' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.38 AM.jpeg', caption: 'Full-Height Blue Chevron Headboard Wall' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.37 AM.jpeg', caption: 'Diamond Quilted Upholstered Headboard' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM (2).jpeg', caption: 'Fluted Channel Pink Bed Headboard' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.33 AM (2).jpeg', caption: 'Modular Patterned Double Lounge Seater' },
+      { src: '/works/WhatsApp Image 2026-08-25 at 9.55.33 AM (1).jpeg', caption: 'Wooden Framed Classic Fabric Sofa' },
     ],
   },
   {
@@ -119,7 +145,7 @@ export const services: Service[] = [
     stats: [
       { value: '8+', label: 'Ceiling Types' },
       { value: '100%', label: 'Professional Install' },
-      { value: '9AM–10PM', label: 'Available Daily' },
+      { value: '10AM–7PM', label: 'Mon – Fri' },
     ],
     process: [
       { step: '01', title: 'Site Assessment', desc: 'Evaluate ceiling height, structure, and requirements.' },
@@ -135,6 +161,16 @@ export const services: Service[] = [
       'Residential and commercial projects',
       'Clean workmanship and finishing',
       'Timely completion',
+    ],
+    gallery: [
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM (1).jpeg', caption: 'Gypsum False Ceiling with Chandelier & Cove Lights' },
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM.jpeg', caption: 'Kitchen & Dining False Ceiling Design' },
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM (1).jpeg', caption: 'Decorative Classic Ceiling with Chandelier' },
+      { src: '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM.jpeg', caption: 'Bedroom POP Ceiling with Warm Ambience' },
+      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM (1).jpeg', caption: 'Geometric PVC False Ceiling' },
+      { src: '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM.jpeg', caption: 'PVC Ceiling with Perimeter Lighting' },
+      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM.jpeg', caption: 'Curved Wave Profile Light Ceiling' },
+      { src: '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg', caption: 'Minimal S-Curve Profile Light Integration' },
     ],
   },
   {
@@ -156,7 +192,7 @@ export const services: Service[] = [
     stats: [
       { value: '24/7', label: 'Coverage Available' },
       { value: '100%', label: 'Background Verified' },
-      { value: '9AM–10PM', label: 'Office Hours' },
+      { value: '10AM–7PM', label: 'Office Hours' },
     ],
     process: [
       { step: '01', title: 'Requirement Assessment', desc: 'Understand your security needs and site specifics.' },
@@ -193,7 +229,7 @@ export const services: Service[] = [
     stats: [
       { value: 'Daily', label: 'Service Available' },
       { value: '100%', label: 'Trained Staff' },
-      { value: '9AM–10PM', label: 'Available Daily' },
+      { value: '10AM–7PM', label: 'Mon – Fri' },
     ],
     process: [
       { step: '01', title: 'Requirement Discussion', desc: 'Understand your space, schedule, and specific needs.' },
@@ -231,7 +267,7 @@ export const services: Service[] = [
     stats: [
       { value: '14+', label: 'Pest Types Covered' },
       { value: '100%', label: 'Safe Treatments' },
-      { value: '9AM–10PM', label: 'Available Daily' },
+      { value: '10AM–7PM', label: 'Mon – Fri' },
     ],
     process: [
       { step: '01', title: 'Inspection', desc: 'Thorough inspection to identify pest type and infestation level.' },
@@ -269,7 +305,7 @@ export const services: Service[] = [
     stats: [
       { value: 'Daily', label: 'Delivery Available' },
       { value: '100%', label: 'Fresh & Hygienic' },
-      { value: '9AM–10PM', label: 'Order Support' },
+      { value: '10AM–7PM', label: 'Order Support' },
     ],
     process: [
       { step: '01', title: 'Requirement Discussion', desc: 'Understand your fruit preferences, quantities, and schedule.' },
@@ -306,7 +342,7 @@ export const services: Service[] = [
     stats: [
       { value: '12+', label: 'Staff Categories' },
       { value: '100%', label: 'Verified Candidates' },
-      { value: '9AM–10PM', label: 'Available Daily' },
+      { value: '10AM–7PM', label: 'Mon – Fri' },
     ],
     process: [
       { step: '01', title: 'Requirement Brief', desc: 'Understand the role, skills, and number of staff required.' },

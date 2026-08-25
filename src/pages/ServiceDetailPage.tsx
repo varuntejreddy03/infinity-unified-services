@@ -8,13 +8,10 @@ import { contact } from '../data/contact';
 import officeInteriorImage from '../assets/generated/item-office-interior.webp';
 import modularKitchenImage from '../assets/generated/item-modular-kitchen.webp';
 import wardrobeImage from '../assets/generated/item-wardrobe.webp';
-import bedroomHeadboardImage from '../assets/generated/item-bedroom-headboard.webp';
 import interiorRenovationImage from '../assets/generated/item-interior-renovation.webp';
 import interiorImage from '../assets/generated/service-interior.webp';
-import furnitureImage from '../assets/generated/service-furniture.webp';
 import securityImage from '../assets/generated/service-security.webp';
 import housekeepingImage from '../assets/generated/service-housekeeping.webp';
-import aboutTeamImage from '../assets/generated/about-team.webp';
 import ceilingGridImage from '../assets/generated/item-ceiling-grid.webp';
 import securityApartmentImage from '../assets/generated/item-security-apartment.webp';
 import securityFactoryImage from '../assets/generated/item-security-factory.webp';
@@ -54,56 +51,76 @@ import pestCommercialImage from '../assets/generated/item-pest-commercial.webp';
 import pestResidentialImage from '../assets/generated/item-pest-residential.webp';
 import pestIndustrialImage from '../assets/generated/item-pest-industrial.webp';
 import pestSanitizationImage from '../assets/generated/item-pest-sanitization.webp';
+import livingRoomImage from '../assets/generated/item-living-room.webp';
+import tvUnitImage from '../assets/generated/item-tv-unit.webp';
+import commercialInteriorImage from '../assets/generated/item-commercial-interior.webp';
+import spacePlanningImage from '../assets/generated/item-space-planning.webp';
+import ceilingGypsumImage from '../assets/generated/item-ceiling-gypsum.webp';
+import ceilingPopImage from '../assets/generated/item-ceiling-pop.webp';
+import ceilingDecorativeImage from '../assets/generated/item-ceiling-decorative.webp';
+import ceilingPvcImage from '../assets/generated/item-ceiling-pvc.webp';
+import ceilingLightingImage from '../assets/generated/item-ceiling-lighting.webp';
 
 const iconMap: Record<string, React.ElementType> = { Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users };
 
 const includedServiceImages: Record<string, string> = {
+  // Interior Design
   'Residential Interiors': interiorImage,
-  'Commercial Interiors': officeInteriorImage,
+  'Commercial Interiors': commercialInteriorImage,
   'Office Interior Design': officeInteriorImage,
   'Modular Kitchens': modularKitchenImage,
   Wardrobes: wardrobeImage,
-  'TV Units': interiorImage,
-  'Living Room Design': interiorImage,
-  'Bedroom Design': bedroomHeadboardImage,
+  'TV Units': tvUnitImage,
+  'Living Room Design': livingRoomImage,
+  'Bedroom Design': '/works/WhatsApp Image 2026-08-25 at 9.55.38 AM.jpeg',
   'Curtains & Blinds': '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg',
-  'Headboard Design': bedroomHeadboardImage,
-  'Space Planning': aboutTeamImage,
+  'Headboard Design': '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM (1).jpeg',
+  'Space Planning': spacePlanningImage,
   'Interior Renovation': interiorRenovationImage,
-  'Modular Furniture': furnitureImage,
+
+  // Furniture Solutions
+  'Modular Furniture': '/works/WhatsApp Image 2026-08-25 at 9.55.35 AM (1).jpeg',
   'Office Furniture': '/furniture/office-furniture.jpeg',
-  'Home Furniture': '/furniture/sofas-lounges.jpeg',
-  'Wooden Furniture': furnitureImage,
+  'Home Furniture': '/works/WhatsApp Image 2026-08-25 at 9.55.33 AM.jpeg',
+  'Wooden Furniture': '/works/WhatsApp Image 2026-08-25 at 9.55.34 AM.jpeg',
   'Storage Cabinets': wardrobeImage,
-  Workstations: '/furniture/office-furniture.jpeg',
+  Workstations: officeInteriorImage,
   'Reception Tables': '/furniture/dining-sets.jpeg',
-  'Conference Tables': '/furniture/dining-sets.jpeg',
-  Headboards: bedroomHeadboardImage,
-  'Customized Furniture': furnitureImage,
-  'Gypsum Ceiling': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM.jpeg',
-  'POP Ceiling': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM.jpeg',
+  'Conference Tables': '/furniture/office-furniture.jpeg',
+  Headboards: '/works/WhatsApp Image 2026-08-25 at 9.55.37 AM (1).jpeg',
+  'Customized Furniture': '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM.jpeg',
+
+  // False Ceiling Works
+  'Gypsum Ceiling': ceilingGypsumImage,
+  'POP Ceiling': ceilingPopImage,
   'Grid Ceiling': ceilingGridImage,
-  'PVC Ceiling': '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.29 PM.jpeg',
-  'Decorative Ceiling Designs': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.22 PM (1).jpeg',
-  'Lighting Integration': '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.23 PM.jpeg',
+  'PVC Ceiling': ceilingPvcImage,
+  'Decorative Ceiling Designs': ceilingDecorativeImage,
+  'Lighting Integration': ceilingLightingImage,
   'Commercial Ceiling Solutions': '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM.jpeg',
   'Residential Ceiling Solutions': '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.25 PM.jpeg',
+
+  // Security Services
   'Security Guards': securityImage,
-  'Corporate Security': securityImage,
+  'Corporate Security': '/images/security-guard.png',
   'Apartment Security': securityApartmentImage,
   'Factory Security': securityFactoryImage,
   'Event Security': securityEventImage,
   'Office Security': securityImage,
-  'Visitor Management': securityImage,
-  'Access Control Support': securityImage,
+  'Visitor Management': staffingFrontOfficeImage,
+  'Access Control Support': staffingOfficeSupportImage,
+
+  // Housekeeping & Maid Services
   'Housekeeping Staff': housekeepingImage,
-  'Office Cleaning': housekeepingImage,
+  'Office Cleaning': housekeepingOfficeSupportImage,
   'Residential Maid Services': housekeepingResidentialImage,
   'Deep Cleaning Support': housekeepingDeepImage,
   'Pantry Staff': housekeepingPantryImage,
-  'Office Boy Services': housekeepingOfficeSupportImage,
-  'Cleaning Staff': housekeepingImage,
-  'Facility Support Staff': housekeepingImage,
+  'Office Boy Services': staffingOfficeSupportImage,
+  'Cleaning Staff': housekeepingDeepImage,
+  'Facility Support Staff': housekeepingResidentialImage,
+
+  // Pest Control Services
   'General Pest Control': pestGeneralImage,
   'Cockroach Control': pestCockroachImage,
   'Ant Control': pestAntImage,
@@ -118,6 +135,8 @@ const includedServiceImages: Record<string, string> = {
   'Residential Pest Control': pestResidentialImage,
   'Industrial Pest Control': pestIndustrialImage,
   'Sanitization & Disinfection': pestSanitizationImage,
+
+  // Fresh Fruits Supply
   'Corporate Offices': fruitsCorporateImage,
   Hotels: fruitsHotelImage,
   Restaurants: fruitsRestaurantImage,
@@ -125,11 +144,13 @@ const includedServiceImages: Record<string, string> = {
   Hospitals: fruitsHospitalImage,
   'Educational Institutions': fruitsEducationImage,
   'Events & Functions': fruitsEventsImage,
+
+  // Staffing Solutions
   'Permanent Staffing': staffingPermanentImage,
   'Temporary Staffing': staffingTemporaryImage,
   'Contract Staffing': staffingContractImage,
   'Office Support Staff': staffingOfficeSupportImage,
-  'Security Personnel': securityImage,
+  'Security Personnel': securityApartmentImage,
   'Front Office Executives': staffingFrontOfficeImage,
   'Customer Support Executives': staffingCustomerSupportImage,
   'Data Entry Operators': staffingDataEntryImage,
@@ -281,16 +302,16 @@ export default function ServiceDetailPage() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.35, delay: i * 0.04 }}
-                    className="group relative h-44 overflow-hidden rounded bg-navy-900"
+                    className="group relative h-48 sm:h-52 overflow-hidden rounded bg-navy-900 shadow-sm"
                   >
                     <img
                       src={includedServiceImages[item] ?? service.image}
                       alt={item}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-900/15 to-transparent" />
-                    <h3 className="absolute inset-x-0 bottom-0 p-4 font-heading text-sm font-bold text-white">{item}</h3>
+                    <div className="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-900/20 to-transparent" />
+                    <h3 className="absolute inset-x-0 bottom-0 p-4 font-heading text-sm font-bold text-white drop-shadow-sm">{item}</h3>
                   </motion.div>
                 ))}
               </div>
