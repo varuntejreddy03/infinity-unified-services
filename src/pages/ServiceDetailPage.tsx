@@ -58,7 +58,6 @@ import spacePlanningImage from '../assets/generated/item-space-planning.webp';
 import ceilingGypsumImage from '../assets/generated/item-ceiling-gypsum.webp';
 import ceilingPopImage from '../assets/generated/item-ceiling-pop.webp';
 import ceilingDecorativeImage from '../assets/generated/item-ceiling-decorative.webp';
-import ceilingPvcImage from '../assets/generated/item-ceiling-pvc.webp';
 import ceilingLightingImage from '../assets/generated/item-ceiling-lighting.webp';
 
 const iconMap: Record<string, React.ElementType> = { LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck };
