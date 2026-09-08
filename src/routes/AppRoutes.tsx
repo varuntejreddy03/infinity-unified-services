@@ -5,6 +5,7 @@ const HomePage = lazy(() => import('../pages/HomePage'));
 const AboutPage = lazy(() => import('../pages/AboutPage'));
 const ServicesPage = lazy(() => import('../pages/ServicesPage'));
 const ServiceDetailPage = lazy(() => import('../pages/ServiceDetailPage'));
+const StaffingServicePage = lazy(() => import('../pages/StaffingServicePage'));
 const StaffingPage = lazy(() => import('../pages/StaffingPage'));
 const IndustriesPage = lazy(() => import('../pages/IndustriesPage'));
 const CareersPage = lazy(() => import('../pages/CareersPage'));
@@ -28,6 +29,7 @@ export default function AppRoutes() {
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/services" element={<ServicesPage />} />
+        <Route path="/services/staffing" element={<StaffingServicePage />} />
         <Route path="/services/:slug" element={<ServiceDetailPage />} />
         <Route path="/staffing" element={<StaffingPage />} />
         <Route path="/industries" element={<IndustriesPage />} />

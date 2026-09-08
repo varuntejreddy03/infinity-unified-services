@@ -1,12 +1,12 @@
 import { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, ChevronDown, Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users, ArrowRight } from 'lucide-react';
+import { Menu, X, Phone, ChevronDown, LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import logo from '../../assets/logo.png';
 import { navLinks, contact } from '../../data/contact';
 import { services } from '../../data/services';
 
-const iconMap: Record<string, React.ElementType> = { Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users };
+const iconMap: Record<string, React.ElementType> = { LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck };
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);

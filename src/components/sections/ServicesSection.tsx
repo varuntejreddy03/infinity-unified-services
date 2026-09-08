@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users } from 'lucide-react';
+import { ArrowRight, LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck } from 'lucide-react';
 import SectionHeading from '../ui/SectionHeading';
 import { services } from '../../data/services';
 
-const iconMap: Record<string, React.ElementType> = { Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users };
+const iconMap: Record<string, React.ElementType> = { LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck };
 
 export default function ServicesSection() {
   return (
@@ -27,14 +27,14 @@ export default function ServicesSection() {
                 transition={{ duration: 0.4, delay: i * 0.06 }}
                 className="group border border-gray-100 rounded overflow-hidden hover:shadow-lg hover:border-gold-500/30 transition-all duration-300"
               >
-                <div className="relative h-48 overflow-hidden bg-navy-950">
+                <div className="relative h-48 overflow-hidden bg-white flex items-center justify-center">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-navy-900/20 to-transparent group-hover:from-navy-950/50 transition-colors" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-transparent group-hover:from-navy-950/40 transition-colors" />
                   <div className="absolute top-3 left-3 w-10 h-10 bg-gold-500 rounded flex items-center justify-center shadow-md">
                     {Icon && <Icon size={18} className="text-navy-900" />}
                   </div>

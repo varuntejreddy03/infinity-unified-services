@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, CalendarDays, ArrowRight, ShieldCheck, Phone, Sparkles } from 'lucide-react';
+import { Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, ArrowRight, ShieldCheck, Phone, Sparkles, Tv, Radio, HardHat, Leaf, Cpu, Landmark } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import PageHero from '../components/ui/PageHero';
 import SectionHeading from '../components/ui/SectionHeading';
@@ -19,7 +19,7 @@ import manufacturingImage from '../assets/generated/item-staffing-semi-skilled.w
 import eventImage from '../assets/generated/item-security-event.webp';
 
 const iconMap: Record<string, React.ElementType> = {
-  Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, CalendarDays
+  Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, Tv, Radio, HardHat, Leaf, Cpu, Landmark
 };
 
 const industriesData = [
@@ -38,14 +38,21 @@ const industriesData = [
     services: ['Office Interiors', 'Facility Staff', 'Fresh Fruit Supply', 'Corporate Security'],
   },
   {
-    title: 'IT Companies',
+    title: 'IT Services',
     icon: 'Monitor',
     image: itCompanyImage,
-    desc: 'Round-the-clock housekeeping, security, pantry staff, technical workforce, and office setup support for IT campuses.',
-    services: ['24/7 Security', 'Housekeeping', 'Pantry Staff', 'Custom Furniture'],
+    desc: 'Round-the-clock housekeeping, security, pantry staff, IT staffing, and office setup support for tech campuses.',
+    services: ['24/7 Security', 'Housekeeping', 'IT Staffing', 'Custom Furniture'],
   },
   {
-    title: 'Hospitals & Healthcare',
+    title: 'Banking & Financial Services',
+    icon: 'Landmark',
+    image: officeImage,
+    desc: 'Staffing, security, housekeeping, and facility management solutions for banks, NBFCs, and BFSI sector organizations.',
+    services: ['Corporate Security', 'Housekeeping', 'Staffing', 'Facility Management'],
+  },
+  {
+    title: 'Healthcare & Pharma',
     icon: 'Cross',
     image: hospitalImage,
     desc: 'Specialized medical facility sanitization, trained housekeeping staff, security personnel, and fresh fruit supply for health institutions.',
@@ -66,46 +73,81 @@ const industriesData = [
     services: ['Housekeeping Workforce', 'Luxury Furniture', 'Fruit Supply', 'Pest Management'],
   },
   {
-    title: 'Restaurants & Food Outlets',
+    title: 'Retail & E-Commerce',
+    icon: 'ShoppingBag',
+    image: retailImage,
+    desc: 'Immaculate retail housekeeping, store security personnel, modular display furniture, and interior fit-outs for retail and e-commerce.',
+    services: ['Store Security', 'Daily Housekeeping', 'Display Furniture', 'Pest Control'],
+  },
+  {
+    title: 'Telecom',
+    icon: 'Radio',
+    image: itCompanyImage,
+    desc: 'Staffing, facility management, housekeeping, and support services for telecom companies and infrastructure operations.',
+    services: ['Facility Management', 'Housekeeping', 'Security', 'Support Staffing'],
+  },
+  {
+    title: 'Manufacturing & Operations',
+    icon: 'Factory',
+    image: manufacturingImage,
+    desc: 'Industrial pest management, factory security guards, and reliable skilled and semi-skilled manpower for production units.',
+    services: ['Factory Security', 'Industrial Pest Control', 'Skilled Manpower', 'Safety Maintenance'],
+  },
+  {
+    title: 'Transport & Logistics',
+    icon: 'Warehouse',
+    image: warehouseImage,
+    desc: 'Dedicated warehouse security, skilled workforce, pest management, and routine facility housekeeping for logistics hubs.',
+    services: ['Warehouse Workforce', '24/7 Security', 'Rodent & Pest Control', 'Facility Cleaning'],
+  },
+  {
+    title: 'Media & Entertainment',
+    icon: 'Tv',
+    image: eventImage,
+    desc: 'Event security, venue housekeeping, temporary support staff, and facility services for media and entertainment organizations.',
+    services: ['Event Security', 'Temporary Staff', 'Venue Cleaning', 'Facility Support'],
+  },
+  {
+    title: 'Construction',
+    icon: 'HardHat',
+    image: manufacturingImage,
+    desc: 'Skilled and semi-skilled workforce, pre and post-construction pest control, and facility services for construction projects.',
+    services: ['Skilled Workforce', 'Pre-Construction Pest Control', 'Post-Construction Treatment', 'Security'],
+  },
+  {
+    title: 'Agro & Agriculture',
+    icon: 'Leaf',
+    image: restaurantImage,
+    desc: 'Fresh produce supply, pest control, and workforce solutions for agro-based businesses and food processing units.',
+    services: ['Fresh Fruits Supply', 'Pest Control', 'Workforce Solutions', 'Facility Support'],
+  },
+  {
+    title: 'Semi-Conductor & Technology',
+    icon: 'Cpu',
+    image: itCompanyImage,
+    desc: 'Specialized staffing, facility management, and housekeeping for semiconductor and advanced technology companies.',
+    services: ['IT Staffing', 'Facility Management', 'Housekeeping', 'Security'],
+  },
+  {
+    title: 'Government & Public Sector',
+    icon: 'Building',
+    image: officeImage,
+    desc: 'Security, housekeeping, and facility management for government offices, public institutions, and civic organizations.',
+    services: ['Security Guards', 'Housekeeping', 'Pest Control', 'Facility Management'],
+  },
+  {
+    title: 'Restaurants & F&B',
     icon: 'UtensilsCrossed',
     image: restaurantImage,
     desc: 'Daily fresh fruit supply, commercial kitchen pest control, dining furniture, and deep cleaning services for F&B businesses.',
     services: ['Fresh Fruits Supply', 'Kitchen Pest Control', 'Deep Cleaning', 'Dining Furniture'],
   },
   {
-    title: 'Warehouses & Logistics',
-    icon: 'Warehouse',
-    image: warehouseImage,
-    desc: 'Dedicated warehouse security, skilled/semi-skilled workforce, pest management, and routine facility housekeeping.',
-    services: ['Warehouse Workforce', '24/7 Security', 'Rodent & Pest Control', 'Facility Cleaning'],
-  },
-  {
-    title: 'Retail Stores & Malls',
-    icon: 'ShoppingBag',
-    image: retailImage,
-    desc: 'Immaculate retail housekeeping, store security personnel, modular display furniture, and interior fit-outs.',
-    services: ['Store Security', 'Daily Housekeeping', 'Display Furniture', 'Pest Control'],
-  },
-  {
     title: 'Commercial Buildings',
-    icon: 'Building',
-    image: officeImage,
-    desc: 'Complete building maintenance, multi-tenant security operations, false ceiling, and exterior/interior refurbishment.',
+    icon: 'Building2',
+    image: commercialInteriorImage,
+    desc: 'Complete building maintenance, multi-tenant security operations, false ceiling, and interior refurbishment for commercial complexes.',
     services: ['Facility Operations', 'Security Deployment', 'Ceiling & Interiors', 'Common Area Maintenance'],
-  },
-  {
-    title: 'Manufacturing Units',
-    icon: 'Factory',
-    image: manufacturingImage,
-    desc: 'Industrial pest management (pre/post construction), factory security guards, and reliable skilled/semi-skilled manpower.',
-    services: ['Factory Security', 'Industrial Pest Control', 'Skilled Manpower', 'Safety Maintenance'],
-  },
-  {
-    title: 'Event Management',
-    icon: 'CalendarDays',
-    image: eventImage,
-    desc: 'Bespoke event security personnel, venue cleaning staff, temporary support teams, and event setup assistance.',
-    services: ['Event Security', 'Temporary Support Staff', 'Venue Cleaning', 'Fruit Catering Support'],
   },
 ];
 
@@ -130,7 +172,7 @@ export default function IndustriesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
             {[
-              { value: '12+', label: 'Sectors Served' },
+              { value: '18+', label: 'Sectors Served' },
               { value: '100%', label: 'Customized Plans' },
               { value: 'Single', label: 'Trusted Vendor' },
               { value: 'Hyderabad', label: 'Wide Coverage' },

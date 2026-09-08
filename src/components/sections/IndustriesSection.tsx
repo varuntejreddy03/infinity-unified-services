@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion';
-import { Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, CalendarDays } from 'lucide-react';
+import { Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, Tv, Radio, HardHat, Leaf, Cpu, Landmark } from 'lucide-react';
 import SectionHeading from '../ui/SectionHeading';
 import { industries } from '../../data/content';
 
-const iconMap: Record<string, React.ElementType> = { Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, CalendarDays };
+const iconMap: Record<string, React.ElementType> = { Home, Building2, Monitor, Cross, GraduationCap, Hotel, UtensilsCrossed, Warehouse, ShoppingBag, Building, Factory, Tv, Radio, HardHat, Leaf, Cpu, Landmark };
 
 export default function IndustriesSection() {
   return (

@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users } from 'lucide-react';
+import { ArrowRight, LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck } from 'lucide-react';
 import PageHero from '../components/ui/PageHero';
 import CTASection from '../components/sections/CTASection';
 import SectionHeading from '../components/ui/SectionHeading';
 import { services } from '../data/services';
 
-const iconMap: Record<string, React.ElementType> = { Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users };
+const iconMap: Record<string, React.ElementType> = { LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck };
 
 export default function ServicesPage() {
   return (
@@ -40,14 +40,14 @@ export default function ServicesPage() {
                     to={`/services/${service.slug}`}
                     className="group flex flex-col h-full border border-gray-100 bg-white rounded overflow-hidden hover:shadow-xl hover:border-gold-500/40 transition-all duration-300"
                   >
-                    <div className="relative h-48 overflow-hidden">
+                    <div className="relative h-48 overflow-hidden bg-white flex items-center justify-center">
                       <img
                         src={service.image}
                         alt={service.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
                       />
-                      <div className="absolute inset-0 bg-navy-900/40 group-hover:bg-navy-900/25 transition-colors" />
+                      <div className="absolute inset-0 bg-navy-900/20 group-hover:bg-navy-900/10 transition-colors" />
                       <div className="absolute top-3 left-3 w-9 h-9 bg-gold-500 rounded flex items-center justify-center shadow">
                         {Icon && <Icon size={17} className="text-navy-900" />}
                       </div>

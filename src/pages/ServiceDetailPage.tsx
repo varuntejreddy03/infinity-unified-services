@@ -1,5 +1,5 @@
 import { useParams, Link, NavLink } from 'react-router-dom';
-import { ArrowRight, CheckCircle, ChevronRight, Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users, Phone } from 'lucide-react';
+import { ArrowRight, CheckCircle, ChevronRight, LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck, Phone } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { services } from '../data/services';
 import CTASection from '../components/sections/CTASection';
@@ -61,7 +61,7 @@ import ceilingDecorativeImage from '../assets/generated/item-ceiling-decorative.
 import ceilingPvcImage from '../assets/generated/item-ceiling-pvc.webp';
 import ceilingLightingImage from '../assets/generated/item-ceiling-lighting.webp';
 
-const iconMap: Record<string, React.ElementType> = { Sofa, Armchair, Layers, Shield, Sparkles, Bug, Apple, Users };
+const iconMap: Record<string, React.ElementType> = { LayoutDashboard, Armchair, Layers, ShieldCheck, Sparkles, Bug, Leaf, UserCheck };
 
 const includedServiceImages: Record<string, string> = {
   // Interior Design
@@ -72,7 +72,7 @@ const includedServiceImages: Record<string, string> = {
   Wardrobes: wardrobeImage,
   'TV Units': tvUnitImage,
   'Living Room Design': livingRoomImage,
-  'Bedroom Design': '/works/WhatsApp Image 2026-08-25 at 9.55.38 AM.jpeg',
+  'Bedroom Design': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM (1).jpeg',
   'Curtains & Blinds': '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg',
   'Headboard Design': '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM (1).jpeg',
   'Space Planning': spacePlanningImage,
@@ -85,8 +85,8 @@ const includedServiceImages: Record<string, string> = {
   'Wooden Furniture': '/works/WhatsApp Image 2026-08-25 at 9.55.34 AM.jpeg',
   'Storage Cabinets': wardrobeImage,
   Workstations: officeInteriorImage,
-  'Reception Tables': '/furniture/dining-sets.jpeg',
-  'Conference Tables': '/furniture/office-furniture.jpeg',
+  'Reception Tables': '/reception-table-500x500.webp',
+  'Conference Tables': '/Conference Tables new.jpg',
   Headboards: '/works/WhatsApp Image 2026-08-25 at 9.55.37 AM (1).jpeg',
   'Customized Furniture': '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM.jpeg',
 
@@ -94,7 +94,7 @@ const includedServiceImages: Record<string, string> = {
   'Gypsum Ceiling': ceilingGypsumImage,
   'POP Ceiling': ceilingPopImage,
   'Grid Ceiling': ceilingGridImage,
-  'PVC Ceiling': ceilingPvcImage,
+  'PVC Ceiling': '/Pvc celing/WhatsApp Image 2026-08-21 at 6.06.28 PM (1).jpeg',
   'Decorative Ceiling Designs': ceilingDecorativeImage,
   'Lighting Integration': ceilingLightingImage,
   'Commercial Ceiling Solutions': '/Lighting integration (profile light)/WhatsApp Image 2026-08-21 at 6.06.24 PM.jpeg',
@@ -302,16 +302,19 @@ export default function ServiceDetailPage() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.35, delay: i * 0.04 }}
-                    className="group relative h-48 sm:h-52 overflow-hidden rounded bg-navy-900 shadow-sm"
+                    className="group relative overflow-hidden rounded border border-gray-100 bg-white shadow-sm hover:shadow-md transition-all"
                   >
-                    <img
-                      src={includedServiceImages[item] ?? service.image}
-                      alt={item}
-                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                      loading="lazy"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-900/20 to-transparent" />
-                    <h3 className="absolute inset-x-0 bottom-0 p-4 font-heading text-sm font-bold text-white drop-shadow-sm">{item}</h3>
+                    <div className="bg-gray-50 flex items-center justify-center p-3">
+                      <img
+                        src={includedServiceImages[item] ?? service.image}
+                        alt={item}
+                        className="w-full h-auto max-h-64 object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div className="px-4 py-3 border-t border-gray-100">
+                      <h3 className="font-heading text-sm font-bold text-navy-900">{item}</h3>
+                    </div>
                   </motion.div>
                 ))}
               </div>
