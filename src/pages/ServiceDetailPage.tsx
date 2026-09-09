@@ -71,7 +71,7 @@ const includedServiceImages: Record<string, string> = {
   Wardrobes: wardrobeImage,
   'TV Units': tvUnitImage,
   'Living Room Design': livingRoomImage,
-  'Bedroom Design': '/Pop celing and gypsum ceiling/WhatsApp Image 2026-08-21 at 6.06.21 PM (1).jpeg',
+  'Bedroom Design': '/WhatsApp Image 2026-09-09 at 1.54.13 AM.jpeg',
   'Curtains & Blinds': '/curtains/WhatsApp Image 2026-08-21 at 6.07.10 PM.jpeg',
   'Headboard Design': '/works/WhatsApp Image 2026-08-25 at 9.55.36 AM (1).jpeg',
   'Space Planning': spacePlanningImage,
